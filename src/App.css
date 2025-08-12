@@ -1,0 +1,80 @@
+
+.App {
+  text-align: center;
+  padding: 2px;
+  font-family: Arial, sans-serif;
+  background-color:lavender;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+h1 {
+  color: rgb(3, 109, 107);
+  margin-bottom: 30px;
+  background-color: rgba(189, 72, 232, 0.3);
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 140px;
+  color:black;
+  padding: 20px;
+  box-sizing: 2px 2px 2px rgb(241, 129, 129);
+
+}
+
+.profile-card{
+  background-color: rgb(242, 243, 234);
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(234, 91, 91, 0.1);
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.profile-card:hover {
+  transition: 0.6s;
+  transform: scale(1.02);
+}
+
+.profile-card h2 {
+  color: #0055aa;
+  margin-bottom: 10px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.profile-card p {
+  margin: 6px 0;
+  color: #444;
+  font-size: 14px;
+}
+
+.profile-card img{
+  width:85px;
+  height:85px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.image-container {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.image-container img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  object-fit: cover;
+}
